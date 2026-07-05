@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auror Exam: The Retro Trials</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    height: 100%;
+    background: #0d0d1a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Courier New', monospace;
+    overflow: hidden;
+  }
+  #game-wrap {
+    position: relative;
+    line-height: 0;
+  }
+  canvas {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    border: 4px solid #3a2d5c;
+    border-radius: 4px;
+    box-shadow: 0 0 40px rgba(120, 80, 220, 0.35);
+    background: #000;
+    max-width: 96vw;
+    max-height: 80vh;
+  }
+  #footer {
+    color: #7a6fa8;
+    font-size: 12px;
+    margin-top: 12px;
+    text-align: center;
+    line-height: 1.6;
+  }
+  #footer b { color: #c9b458; }
+</style>
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game" width="400" height="240"></canvas>
+  </div>
+  <div id="footer">
+    <b>&larr;&rarr;</b>/<b>A D</b> move &nbsp;|&nbsp; <b>Z</b>/<b>&uarr;</b>/<b>W</b> jump &nbsp;|&nbsp;
+    <b>X</b>/<b>SPACE</b> cast spell &nbsp;|&nbsp; <b>ENTER</b> start / continue<br>
+    Grounded in the books: chocolate mends what Dementors take, Skrewts are armoured, and mirrors are not to be dwelt upon.
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
